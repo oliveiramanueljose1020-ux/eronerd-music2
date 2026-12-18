@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05091b">
+  <meta name="description" content="EroNerd Music — músicas oficiais, lançamentos e artistas.">
+  <title>EroNerd Music — Música com identidade própria</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <div class="header-main">
+      <button class="icon-button menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <a class="brand" href="#inicio" aria-label="EroNerd Music - Início">
+        <span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 19v10M15 12v24M22 7v34M29 14v20M36 19v10" /></svg></span>
+        <span class="brand-word"><span>EroNerd</span> <b>Music</b><small>MÚSICAS OFICIAIS · LANÇAMENTOS · EXCLUSIVOS</small></span>
+      </a>
+      <button class="icon-button search-toggle" id="searchToggle" aria-label="Abrir pesquisa" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+      </button>
+    </div>
+    <div class="search-panel" id="searchPanel" hidden>
+      <label class="sr-only" for="searchInput">Pesquisar músicas ou artistas</label>
+      <input id="searchInput" type="search" placeholder="Pesquisar músicas ou artistas..." autocomplete="off">
+      <button id="clearSearch" class="clear-search" type="button">Limpar</button>
+    </div>
+    <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+      <a class="nav-link active" href="#inicio"><span>⌂</span> Início</a>
+      <a class="nav-link" href="#lancamentos"><span>♫</span> Lançamentos</a>
+      <a class="nav-link" href="#artistas"><span>♬</span> Artistas</a>
+      <a class="nav-link" href="#sobre"><span>ⓘ</span> Sobre</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero shell" aria-label="Apresentação">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> A TUA MÚSICA, A TUA IDENTIDADE</span>
+        <h1>O som que<br><span>nos representa.</span></h1>
+        <p>Descobre os lançamentos, acompanha os artistas e encontra as tuas músicas favoritas num só lugar.</p>
+        <a class="button button-primary" href="#lancamentos"><span>Explorar músicas</span><b>↗</b></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="headphone"><span class="cup cup-left"></span><span class="band"></span><span class="cup cup-right"><b>EN</b></span></div>
+        <div class="hero-disc"></div>
+      </div>
+    </section>
+
+    <section class="section shell" id="lancamentos">
+      <div class="section-heading">
+        <div><span class="section-kicker">DESCOBRE O QUE HÁ DE NOVO</span><h2><span class="heading-flare">✦</span> Lançamentos recentes</h2></div>
+        <span class="section-count" id="releaseCount">0 músicas</span>
+      </div>
+      <div class="music-grid" id="musicGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState">
+        <div class="empty-icon">♫</div>
+        <h3>Os próximos sons estão a caminho</h3>
+        <p>Ainda não existem músicas publicadas. Em breve, encontrarás aqui os novos lançamentos EroNerd Music.</p>
+      </div>
+      <p class="no-results" id="noResults" hidden>Não encontrámos músicas com essa pesquisa. Experimenta outro título ou artista.</p>
+    </section>
+
+    <section class="artist-strip shell" id="artistas">
+      <div class="artist-strip-icon">♫</div>
+      <div><span class="section-kicker">IDENTIDADE, RITMO E EXPRESSÃO</span><h2>Os artistas fazem a música.</h2><p>Conhece os nomes por detrás de cada lançamento EroNerd Music.</p></div>
+      <a href="#lancamentos" class="text-link">Explorar catálogo <span>→</span></a>
+    </section>
+
+    <section class="about-section shell" id="sobre">
+      <span class="section-kicker">SOBRE O PROJECTO</span>
+      <h2>Mais do que música.<br><span>Uma identidade própria.</span></h2>
+      <p>O EroNerd Music reúne lançamentos e projectos musicais num espaço digital dedicado à descoberta e partilha de música. Cada publicação apresenta a sua capa, os seus créditos e um acesso directo à página de download.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner shell">
+      <a class="footer-brand" href="#inicio"><span>EroNerd</span> <b>Music</b></a>
+      <p>Música com identidade própria.</p>
+      <a class="back-top" href="#inicio" aria-label="Voltar ao início">↑</a>
+    </div>
+    <div class="footer-bottom shell"><span>© <span id="year"></span> EroNerd Music. Todos os direitos reservados.</span><span>Feito para celebrar a música.</span></div>
+  </footer>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
